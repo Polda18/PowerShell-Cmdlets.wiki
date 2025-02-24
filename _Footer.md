@@ -1,0 +1,1 @@
+Published under the [GNU GPL v3.0 license](https://www.gnu.org/licenses/gpl-3.0.html)
