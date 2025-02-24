@@ -43,6 +43,20 @@ commands for each module:
 PS > Import-Module Utils
 ```
 
+# Known issues
+- `Publish-SteamWorkshopItem` errors despite a valid and existing `.vdf` file,
+  cmdlet however still proceeds to the Workshop item upload. The error is a false
+  alarm. Currently I do not know how to fix this issue. I'll look into it later.
+  If you're interested, the error is as follows:
+```
+InvalidArgument: C:\Users\marpo\Documents\PowerShell\Modules\Utils\Publish-SteamWorkshopItem.ps1:15
+Line |
+  15 |      $ItemDescriptor = Resolve-Path $ItemDescriptor -ErrorAction Stop
+     |      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Cannot convert the "descriptor.vdf" value of type
+     | "System.Management.Automation.PathInfo" to type "System.IO.FileInfo".
+```
+
 # Conclusion
 I hope you'll find these cmdlets really helpful. They're designed primarily
 for Windows users, but Linux users should be able to use them as well.
