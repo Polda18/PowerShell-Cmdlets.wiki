@@ -5,7 +5,7 @@ It uses the command line utility of 7-Zip for creating the pack.
 
 ## Arguments
 - `-SourcePath`: This argument takes a source path as a parameter. This argument is optional. If not present,
-  it takes the present directory as an argument.
+  it takes the current directory as an argument.
 - `-FileName`: This argument takes the filename of the pack to be created as a parameter. This argument is mandatory.
 
 ## Usage example
